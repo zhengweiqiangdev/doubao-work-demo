@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>城市攻略时间轴 · 豆包工作同款成品示例</title>
+<style>
+  :root{
+    --paper:#F4F7FC; --ink:#1B2233; --mut:#6B7488; --accent:#2F6BFF;
+    --soft:#EAF2FF; --line:#E3E8F2; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;line-height:1.6;}
+  .wrap{max-width:1000px;margin:0 auto;padding:48px 24px 64px;}
+  .head{background:var(--card);border:1.5px solid var(--line);border-radius:28px;padding:36px;box-shadow:0 18px 44px rgba(31,55,110,.12);text-align:center;}
+  .head h1{font-size:30px;margin-bottom:10px;}
+  .head p{color:var(--mut);font-size:16px;}
+  .axis{position:relative;margin-top:48px;display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap;}
+  .axis::before{content:"";position:absolute;left:8%;right:8%;top:56px;height:3px;background:#BFD6FF;}
+  .node{flex:1;min-width:240px;text-align:center;position:relative;}
+  .dot{width:112px;height:112px;margin:0 auto;border-radius:56px;background:var(--card);border:5px solid var(--accent);display:flex;align-items:center;justify-content:center;font-size:34px;position:relative;z-index:1;}
+  .panel{background:#F1F5FC;border:1.5px solid #BFD6FF;border-radius:22px;margin-top:18px;padding:22px;}
+  .panel h3{font-size:19px;margin-bottom:10px;}
+  .panel p{color:var(--mut);font-size:15px;}
+  .tips{margin-top:40px;background:var(--soft);border:1.5px solid #BFD6FF;border-radius:24px;padding:26px;}
+  .tips h2{font-size:20px;margin-bottom:14px;}
+  .tips ul{padding-left:22px;color:var(--mut);font-size:15px;}
+  .tips li{margin-bottom:8px;}
+  .note{margin-top:32px;color:var(--mut);font-size:13px;text-align:center;}
+  @media (max-width:860px){.axis{flex-direction:column;}.axis::before{display:none;}.dot{margin:0 auto;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="head">
+    <h1>周末城市攻略 · 行程时间轴</h1>
+    <p>按早上、下午、晚上把点位排好，每个点位配简介和出行建议，朋友打开就能看懂行程。</p>
+  </section>
+
+  <section class="axis">
+    <div class="node">
+      <div class="dot">🌅</div>
+      <div class="panel">
+        <h3>早上</h3>
+        <p>睡到自然醒，先逛老城街区和早餐店，慢节奏开局，留出拍照和吃 brunch 的时间。</p>
+      </div>
+    </div>
+    <div class="node">
+      <div class="dot">☀️</div>
+      <div class="panel">
+        <h3>下午</h3>
+        <p>打卡博物馆 / 观景台 / 商圈，按步行顺序串联点位，中途安排休息和喝咖啡的空档。</p>
+      </div>
+    </div>
+    <div class="node">
+      <div class="dot">🌙</div>
+      <div class="panel">
+        <h3>晚上</h3>
+        <p>看夜景、逛夜市，选就近的晚餐点，把返程路线和末班车时间提前记好。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tips">
+    <h2>每个点位都可以配简介和建议</h2>
+    <ul>
+      <li>点位简介：看点、特色、适合停留多久。</li>
+      <li>出行建议：交通方式、步行顺序、避坑提示。</li>
+      <li>一轮轮调整：加点位、换顺序、改配色、调文案，改到满意为止。</li>
+    </ul>
+  </section>
+
+  <p class="note">本页为豆包工作「一句话生成网页」同款效果演示页面，仅作视频内容示例。</p>
+</div>
+</body>
+</html>

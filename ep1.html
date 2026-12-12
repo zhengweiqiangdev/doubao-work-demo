@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>个人主页 · 豆包工作同款成品示例</title>
+<style>
+  :root{
+    --paper:#F4F7FC; --ink:#1B2233; --mut:#6B7488; --accent:#2F6BFF;
+    --soft:#EAF2FF; --line:#E3E8F2; --card:#FFFFFF; --gold:#FFB020;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;line-height:1.6;}
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 24px 64px;}
+  .hero{background:var(--card);border:1.5px solid var(--line);border-radius:28px;padding:40px;box-shadow:0 18px 44px rgba(31,55,110,.12);display:flex;gap:28px;align-items:center;flex-wrap:wrap;}
+  .avatar{width:112px;height:112px;border-radius:56px;background:var(--soft);border:3px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:40px;}
+  .hero h1{font-size:32px;margin-bottom:8px;}
+  .hero p{color:var(--mut);font-size:17px;}
+  .tags{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;}
+  .tag{background:var(--soft);border:1.5px solid #BFD6FF;border-radius:16px;padding:8px 16px;font-size:15px;color:var(--ink);}
+  h2{font-size:22px;margin:36px 0 18px;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:24px;}
+  .card .bar{height:14px;border-radius:7px;background:#D7E2F4;margin-bottom:14px;}
+  .card .bar.short{width:62%;}
+  .card h3{font-size:18px;margin-bottom:8px;}
+  .card p{color:var(--mut);font-size:15px;}
+  .contact{background:var(--soft);border:1.5px solid #BFD6FF;border-radius:24px;padding:26px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;}
+  .contact .item{font-size:16px;}
+  .note{margin-top:32px;color:var(--mut);font-size:13px;text-align:center;}
+  @media (max-width:860px){.grid{grid-template-columns:1fr;}.hero{flex-direction:column;text-align:center;}.tags{justify-content:center;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="avatar">👋</div>
+    <div>
+      <h1>郑伟强 · 前端 / 产品落地</h1>
+      <p>一句话说清想法，把主页、简历、作品页做成能直接打开分享的网页。</p>
+      <div class="tags">
+        <span class="tag">网页开发</span>
+        <span class="tag">交互设计</span>
+        <span class="tag">自动化</span>
+        <span class="tag">产品落地</span>
+      </div>
+    </div>
+  </section>
+
+  <h2>作品卡片</h2>
+  <section class="grid">
+    <div class="card">
+      <div class="bar"></div><div class="bar short"></div>
+      <h3>个人主页</h3>
+      <p>标题、简介、技能标签、作品与联系方式一屏配齐，方便分享给别人看。</p>
+    </div>
+    <div class="card">
+      <div class="bar"></div><div class="bar short"></div>
+      <h3>作品集 / 简历</h3>
+      <p>把项目经历和成果按板块排好，页面清爽，打开就能读到重点。</p>
+    </div>
+    <div class="card">
+      <div class="bar"></div><div class="bar short"></div>
+      <h3>场景延伸</h3>
+      <p>攻略、祝福页、小店介绍等也能一句话生成，多轮改到满意为止。</p>
+    </div>
+  </section>
+
+  <h2>联系方式</h2>
+  <section class="contact">
+    <span class="item">📮 邮箱：hello@example.com</span>
+    <span class="item">💬 社交主页：示例链接</span>
+    <span class="item">📄 在线简历：示例链接</span>
+  </section>
+
+  <p class="note">本页为豆包工作「一句话生成网页」同款效果演示页面，仅作视频内容示例。</p>
+</div>
+</body>
+</html>
